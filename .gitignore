@@ -1,0 +1,9 @@
+.venv/
+data/*.parquet
+checks.db
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.partial.jsonl
+data/*.part
+.DS_Store

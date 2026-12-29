@@ -1,0 +1,1199 @@
+[
+{
+"id": "validation-0",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small reddish-brown raised dots scattered across leaf surface, some with pale halos",
+"usd": 0.002264,
+"seconds": 2.96
+},
+{
+"id": "validation-1",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Many small raised rust-brown dots with pale rings scattered across green leaf",
+"usd": 0.002789,
+"seconds": 3.51
+},
+{
+"id": "validation-2",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small rust-brown raised dots with pale rings on yellow-tinged leaf",
+"usd": 0.002819,
+"seconds": 3.8
+},
+{
+"id": "validation-3",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small raised reddish-brown dots with pale halos scattered across the leaf surface",
+"usd": 0.0022589999999999997,
+"seconds": 3.15
+},
+{
+"id": "validation-4",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small raised rust-brown spots with pale halos scattered on leaf",
+"usd": 0.002914,
+"seconds": 5.1
+},
+{
+"id": "validation-5",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Multiple small round raised rust-brown dots with pale rings scattered across leaf",
+"usd": 0.0027739999999999996,
+"seconds": 4.52
+},
+{
+"id": "validation-6",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small round rust-brown raised dots with pale rings scattered on green leaf",
+"usd": 0.0029289999999999997,
+"seconds": 4.06
+},
+{
+"id": "validation-7",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Many small round rust-brown raised dots with pale rings across green leaf",
+"usd": 0.002969,
+"seconds": 5.02
+},
+{
+"id": "validation-8",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small brown/rust-colored raised dots scattered across bright green leaf surface",
+"usd": 0.002244,
+"seconds": 1.79
+},
+{
+"id": "validation-9",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small raised rust-brown dots with pale rings, scattered across leaf surface",
+"usd": 0.003124,
+"seconds": 4.34
+},
+{
+"id": "validation-10",
+"truth": "angular_leaf_spot",
+"label": "healthy",
+"sure": 35,
+"seen": "Mottled yellow-green discoloration, diffuse pattern without clear spots or angular boundaries",
+"usd": 0.0028439999999999997,
+"seconds": 4.24
+},
+{
+"id": "validation-11",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small round raised rust-brown dots with pale yellow rings scattered across leaf",
+"usd": 0.002979,
+"seconds": 4.52
+},
+{
+"id": "validation-12",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small rust-brown raised dots with pale rings, pinhead-sized, distributed across leaf surface",
+"usd": 0.0026539999999999997,
+"seconds": 4.01
+},
+{
+"id": "validation-13",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Small reddish-brown raised dots, some with pale halos, scattered across leaf surface",
+"usd": 0.0027739999999999996,
+"seconds": 4.39
+},
+{
+"id": "validation-14",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small round rust-brown raised dots with pale rings scattered across green leaf",
+"usd": 0.002849,
+"seconds": 4.97
+},
+{
+"id": "validation-15",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Many small round raised rust-brown dots with pale yellow rings scattered across leaf",
+"usd": 0.002839,
+"seconds": 5.16
+},
+{
+"id": "validation-16",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small round raised rust-brown dots with pale rings, densely scattered",
+"usd": 0.002594,
+"seconds": 4.56
+},
+{
+"id": "validation-17",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small round rust-brown raised dots with pale rings scattered across leaf surface",
+"usd": 0.0026239999999999996,
+"seconds": 3.51
+},
+{
+"id": "validation-18",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small round rust-brown raised dots with pale rings scattered across leaf surface",
+"usd": 0.0027189999999999996,
+"seconds": 3.32
+},
+{
+"id": "validation-19",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Multiple small rust-brown raised dots with pale yellow rings scattered across leaf",
+"usd": 0.002864,
+"seconds": 4.47
+},
+{
+"id": "validation-20",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Multiple small rust-brown raised dots with pale halos scattered across leaf surface",
+"usd": 0.0027739999999999996,
+"seconds": 4.15
+},
+{
+"id": "validation-21",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 72,
+"seen": "Multiple brown patches with yellow discoloration; some small raised spots, larger irregular markings along veins",
+"usd": 0.002799,
+"seconds": 4.66
+},
+{
+"id": "validation-22",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small rust-brown raised dots with pale rings scattered on green leaf",
+"usd": 0.002989,
+"seconds": 4.5
+},
+{
+"id": "validation-23",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Multiple small round raised rust-brown dots with pale rings scattered across leaf",
+"usd": 0.0030289999999999996,
+"seconds": 4.69
+},
+{
+"id": "validation-24",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small rust-brown raised dots with pale rings scattered across leaf surface",
+"usd": 0.0022389999999999997,
+"seconds": 3.63
+},
+{
+"id": "validation-25",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 72,
+"seen": "Multiple small angular brown patches scattered across leaf surface with irregular edges",
+"usd": 0.0030689999999999997,
+"seconds": 5.87
+},
+{
+"id": "validation-26",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small round raised rust-brown dots with pale rings scattered across green leaf",
+"usd": 0.002739,
+"seconds": 4.88
+},
+{
+"id": "validation-27",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "numerous small reddish-brown circular lesions scattered across leaf surface, some with pale halos",
+"usd": 0.0022689999999999997,
+"seconds": 3.45
+},
+{
+"id": "validation-28",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small round raised rust-brown dots with pale rings distributed across leaf",
+"usd": 0.0025489999999999996,
+"seconds": 4.28
+},
+{
+"id": "validation-29",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small raised brown dots with pale yellow rings scattered across leaf surface",
+"usd": 0.0030039999999999997,
+"seconds": 5.66
+},
+{
+"id": "validation-30",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 92,
+"seen": "numerous small rust-brown raised pustules with pale halos scattered across leaf",
+"usd": 0.003384,
+"seconds": 6.18
+},
+{
+"id": "validation-31",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Multiple tan/brown irregular patches with angular edges along leaf veins, some yellowing around lesions",
+"usd": 0.0022789999999999998,
+"seconds": 3.67
+},
+{
+"id": "validation-32",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Multiple reddish-brown irregular patches with angular boundaries following leaf veins, some coalescing with yellowing margins",
+"usd": 0.002299,
+"seconds": 4.03
+},
+{
+"id": "validation-33",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small round rust-brown raised dots with pale halos scattered across leaf surface",
+"usd": 0.002679,
+"seconds": 4.69
+},
+{
+"id": "validation-34",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Multiple small rust-brown raised dots with pale rings scattered across green leaf",
+"usd": 0.0029839999999999997,
+"seconds": 5.28
+},
+{
+"id": "validation-35",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small round raised rust-brown spots with pale rings scattered across leaf",
+"usd": 0.0025789999999999997,
+"seconds": 4.47
+},
+{
+"id": "validation-36",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small round raised rust-brown dots with pale yellow rings, densely scattered across leaf",
+"usd": 0.002754,
+"seconds": 5.02
+},
+{
+"id": "validation-37",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "Multiple brown patches with angular edges constrained by veins, yellow surrounding tissue, patches merge together",
+"usd": 0.003044,
+"seconds": 5.83
+},
+{
+"id": "validation-38",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Dense small rust-brown raised dots with pale halos, leaf yellowing, pinhead to small pellet size",
+"usd": 0.0030289999999999996,
+"seconds": 5.98
+},
+{
+"id": "validation-39",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Many small round rust-brown spots with pale rings across green leaf surface",
+"usd": 0.0028339999999999997,
+"seconds": 5.8
+},
+{
+"id": "validation-40",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 75,
+"seen": "Multiple brown/rust-colored spots with angular, irregular borders. Some spots show yellow halos around edges.",
+"usd": 0.0022839999999999996,
+"seconds": 4.03
+},
+{
+"id": "validation-41",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small reddish-brown circular raised dots scattered across leaf surface, some with pale rings",
+"usd": 0.002264,
+"seconds": 4.24
+},
+{
+"id": "validation-42",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small round rust-brown raised dots with pale rings scattered on green leaf",
+"usd": 0.0030589999999999997,
+"seconds": 6.08
+},
+{
+"id": "validation-43",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Multiple small brown/rust-colored spots scattered across yellow-green leaf surface",
+"usd": 0.002244,
+"seconds": 3.95
+},
+{
+"id": "validation-44",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with minimal small marks, light reflections, and fine veins",
+"usd": 0.002799,
+"seconds": 5.56
+},
+{
+"id": "validation-45",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small round raised dots with reddish-brown centers and pale yellow rings scattered across leaf surface",
+"usd": 0.0022689999999999997,
+"seconds": 3.82
+},
+{
+"id": "validation-46",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small rust-brown raised dots with pale halos scattered across leaf",
+"usd": 0.002884,
+"seconds": 4.49
+},
+{
+"id": "validation-47",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green surface with visible veins and natural texture. No discoloration, spots, or patches visible.",
+"usd": 0.0022689999999999997,
+"seconds": 3.59
+},
+{
+"id": "validation-48",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Minimal scattered small reddish dots on otherwise green leaf, no extensive lesions or patterns",
+"usd": 0.0027589999999999997,
+"seconds": 4.97
+},
+{
+"id": "validation-49",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green coloring with visible veins and slight texture. No raised dots, patches, or discoloration.",
+"usd": 0.0022689999999999997,
+"seconds": 3.45
+},
+{
+"id": "validation-50",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small rust-brown raised dots with pale rings across leaf surface",
+"usd": 0.0026539999999999997,
+"seconds": 5.69
+},
+{
+"id": "validation-51",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Multiple small yellowish-brown raised dots scattered across leaf surface, some with pale halos",
+"usd": 0.0022589999999999997,
+"seconds": 3.36
+},
+{
+"id": "validation-52",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf, some fine vein texture visible, no discoloration or spots",
+"usd": 0.0022489999999999997,
+"seconds": 3.85
+},
+{
+"id": "validation-53",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small round raised rust-brown dots with pale rings scattered across leaf",
+"usd": 0.0026539999999999997,
+"seconds": 4.49
+},
+{
+"id": "validation-54",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with visible veins, no patches or spots visible",
+"usd": 0.0026039999999999995,
+"seconds": 4.13
+},
+{
+"id": "validation-55",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small round raised rust-brown dots with pale yellow rings distributed across leaf",
+"usd": 0.002619,
+"seconds": 4.89
+},
+{
+"id": "validation-56",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small rust-brown raised pustules with pale rings scattered across leaf surface",
+"usd": 0.002809,
+"seconds": 5.27
+},
+{
+"id": "validation-57",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 92,
+"seen": "Even bright green coloration with visible veins and natural texture. Light reflections and shadows visible. No brown patches, rust spots, or yellowing.",
+"usd": 0.002309,
+"seconds": 3.98
+},
+{
+"id": "validation-58",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with natural veins and light reflections, no disease symptoms visible",
+"usd": 0.002614,
+"seconds": 4.7
+},
+{
+"id": "validation-59",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 72,
+"seen": "Small scattered pale/rust-colored raised dots with faint rings, typical of rust pustules",
+"usd": 0.0027489999999999997,
+"seconds": 5.06
+},
+{
+"id": "validation-60",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 72,
+"seen": "Small yellowish spots scattered across leaf surface, some with reddish centers",
+"usd": 0.002244,
+"seconds": 4.06
+},
+{
+"id": "validation-61",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small round raised rust-brown dots with pale rings, scattered across green leaf",
+"usd": 0.0026739999999999997,
+"seconds": 4.51
+},
+{
+"id": "validation-62",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Small pale yellowish dots scattered across green leaf, raised appearance",
+"usd": 0.002529,
+"seconds": 4.96
+},
+{
+"id": "validation-63",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with visible veins, light reflections, no patches or pustules",
+"usd": 0.002889,
+"seconds": 5.62
+},
+{
+"id": "validation-64",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Small round raised brownish dots scattered across leaf surface with pale halos",
+"usd": 0.0022389999999999997,
+"seconds": 4.13
+},
+{
+"id": "validation-65",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 72,
+"seen": "Small scattered tan-brown raised dots across leaf surface, no angular patches or yellowing",
+"usd": 0.0030889999999999997,
+"seconds": 6.34
+},
+{
+"id": "validation-66",
+"truth": "bean_rust",
+"label": "angular_leaf_spot",
+"sure": 72,
+"seen": "Multiple irregular brownish spots with yellow halos, some angular boundaries following veins",
+"usd": 0.002789,
+"seconds": 5.03
+},
+{
+"id": "validation-67",
+"truth": "bean_rust",
+"label": "angular_leaf_spot",
+"sure": 72,
+"seen": "Small brown spots with irregular edges, some yellowing around affected areas, veins visible",
+"usd": 0.002264,
+"seconds": 3.75
+},
+{
+"id": "validation-68",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small round rust-brown raised dots with pale rings scattered across green leaf",
+"usd": 0.003124,
+"seconds": 5.83
+},
+{
+"id": "validation-69",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small, round, raised brown/rust-colored dots scattered across leaf surface with pale halos",
+"usd": 0.0022689999999999997,
+"seconds": 3.96
+},
+{
+"id": "validation-70",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 72,
+"seen": "Mostly green leaf with a few tiny faint spots, no raised pustules or angular patches",
+"usd": 0.0030689999999999997,
+"seconds": 5.76
+},
+{
+"id": "validation-71",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 95,
+"seen": "Uniform green leaf with natural veining, no lesions or discoloration",
+"usd": 0.0029239999999999995,
+"seconds": 5.1
+},
+{
+"id": "validation-72",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small raised rust-brown dots with pale rings distributed across leaf",
+"usd": 0.0025139999999999997,
+"seconds": 4.09
+},
+{
+"id": "validation-73",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 95,
+"seen": "Very light surface dust and soil particles, some minor raised veins, otherwise uniform green coloration",
+"usd": 0.002254,
+"seconds": 3.49
+},
+{
+"id": "validation-74",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with raised veins and light reflections, no brown patches, rust spots, or discoloration",
+"usd": 0.002274,
+"seconds": 3.45
+},
+{
+"id": "validation-75",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small rust-brown raised pustules scattered on leaf, some with pale halos. No angular patterns.",
+"usd": 0.003229,
+"seconds": 5.48
+},
+{
+"id": "validation-76",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Numerous small round rust-brown raised dots with pale yellow rings",
+"usd": 0.003079,
+"seconds": 5.47
+},
+{
+"id": "validation-77",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Multiple small round raised rust-brown dots with pale rings scattered on leaf",
+"usd": 0.0025989999999999997,
+"seconds": 4.19
+},
+{
+"id": "validation-78",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 92,
+"seen": "Even bright green, clear veins, light reflections, no lesions or discoloration",
+"usd": 0.002754,
+"seconds": 4.01
+},
+{
+"id": "validation-79",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Many small rust-brown raised dots with pale rings, distributed across leaf surface",
+"usd": 0.0027189999999999996,
+"seconds": 3.81
+},
+{
+"id": "validation-80",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Small yellowish spots scattered across leaf surface, some with slightly raised appearance, no angular patterns or rust-brown coloring visible",
+"usd": 0.0022839999999999996,
+"seconds": 3.2
+},
+{
+"id": "validation-81",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Multiple small round tan-brown pustules with pale rings, scattered across green leaf surface",
+"usd": 0.003204,
+"seconds": 5.42
+},
+{
+"id": "validation-82",
+"truth": "bean_rust",
+"label": "angular_leaf_spot",
+"sure": 72,
+"seen": "Yellow-brown discoloration following vein patterns; angular patches on green leaf surface",
+"usd": 0.0026939999999999998,
+"seconds": 4.64
+},
+{
+"id": "validation-83",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Multiple small round rust-brown raised dots with thin pale yellow rings, distributed across leaf",
+"usd": 0.002764,
+"seconds": 3.71
+},
+{
+"id": "validation-84",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with natural veins, light reflections, no disease spots or patches",
+"usd": 0.002849,
+"seconds": 3.79
+},
+{
+"id": "validation-85",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 78,
+"seen": "Multiple small brown round spots with pale halos, raised pustules scattered across leaf",
+"usd": 0.002999,
+"seconds": 4.58
+},
+{
+"id": "validation-86",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Many small round raised rust-brown dots with pale yellow rings scattered across leaf",
+"usd": 0.0032189999999999996,
+"seconds": 4.72
+},
+{
+"id": "validation-87",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Small faint spots, possibly dust or leaf texture; no rust pustules or angular patches",
+"usd": 0.002904,
+"seconds": 5.12
+},
+{
+"id": "validation-88",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Multiple small round raised rust-brown dots with pale rings scattered on green leaf",
+"usd": 0.0030139999999999998,
+"seconds": 4.69
+},
+{
+"id": "validation-89",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Green leaf with natural vein pattern, light reflections, no lesions or spots",
+"usd": 0.0026539999999999997,
+"seconds": 3.8
+},
+{
+"id": "validation-90",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with normal veining, no patches or rust spots visible",
+"usd": 0.002594,
+"seconds": 3.35
+},
+{
+"id": "validation-91",
+"truth": "healthy",
+"label": "healthy",
+"sure": 78,
+"seen": "Pale yellowish-green with prominent veining, no rust spots or angular patches",
+"usd": 0.0029189999999999997,
+"seconds": 4.58
+},
+{
+"id": "validation-92",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with visible veining, no patches or raised dots visible",
+"usd": 0.002839,
+"seconds": 4.59
+},
+{
+"id": "validation-93",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible veins and light reflections. No patches, spots, or raised dots visible.",
+"usd": 0.0022689999999999997,
+"seconds": 3.14
+},
+{
+"id": "validation-94",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Completely even bright green leaf with no patches, spots, rings or raised dots visible",
+"usd": 0.002244,
+"seconds": 3.13
+},
+{
+"id": "validation-95",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible veins and natural texture. No spots, patches, or rust-colored dots.",
+"usd": 0.0022689999999999997,
+"seconds": 3.16
+},
+{
+"id": "validation-96",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with normal veining and light reflections, no lesions",
+"usd": 0.002904,
+"seconds": 4.78
+},
+{
+"id": "validation-97",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible veins and vascular pattern. No discoloration, spots, or lesions present.",
+"usd": 0.0022789999999999998,
+"seconds": 3.83
+},
+{
+"id": "validation-98",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible vein structure and light reflections. No spots, patches, or raised lesions.",
+"usd": 0.002274,
+"seconds": 3.64
+},
+{
+"id": "validation-99",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with visible veins, no disease spots or discoloration",
+"usd": 0.002679,
+"seconds": 4.15
+},
+{
+"id": "validation-100",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible vein structure, no spots, patches, or raised dots visible",
+"usd": 0.002254,
+"seconds": 3.05
+},
+{
+"id": "validation-101",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with normal venation, no patches, pustules, or discoloration",
+"usd": 0.0029089999999999997,
+"seconds": 4.17
+},
+{
+"id": "validation-102",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Bright green leaf with normal venation, no patches or raised dots visible",
+"usd": 0.002659,
+"seconds": 3.72
+},
+{
+"id": "validation-103",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Bright green leaf with prominent normal vein pattern and light reflections. No lesions, pustules, or discoloration.",
+"usd": 0.003039,
+"seconds": 4.96
+},
+{
+"id": "validation-104",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible vein structure, no lesions, spots, or discoloration",
+"usd": 0.0022589999999999997,
+"seconds": 3.21
+},
+{
+"id": "validation-105",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with visible veins, no lesions or discoloration",
+"usd": 0.0027089999999999996,
+"seconds": 4.8
+},
+{
+"id": "validation-106",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible veins and vein network. No spots, patches, or raised dots visible.",
+"usd": 0.0022689999999999997,
+"seconds": 2.93
+},
+{
+"id": "validation-107",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Minor dust and natural veining; no brown patches or rust spots",
+"usd": 0.002874,
+"seconds": 4.72
+},
+{
+"id": "validation-108",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with visible veins and light reflections, no disease lesions",
+"usd": 0.002689,
+"seconds": 4.21
+},
+{
+"id": "validation-109",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with normal vein patterns and light reflections",
+"usd": 0.002869,
+"seconds": 4.6
+},
+{
+"id": "validation-110",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green coloring with visible veins and light reflections. No patches, spots, or rust-colored lesions present.",
+"usd": 0.0022839999999999996,
+"seconds": 3.07
+},
+{
+"id": "validation-111",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf surface with visible veins and light reflections. No patches, spots, or rust-colored lesions.",
+"usd": 0.0022789999999999998,
+"seconds": 3.75
+},
+{
+"id": "validation-112",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with visible veins, light reflections, no lesions or discoloration",
+"usd": 0.002789,
+"seconds": 4.68
+},
+{
+"id": "validation-113",
+"truth": "healthy",
+"label": "healthy",
+"sure": 78,
+"seen": "Even green leaf with normal veining, minor scattered marks, no angular patches or rust pustules",
+"usd": 0.0030289999999999996,
+"seconds": 5.25
+},
+{
+"id": "validation-114",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Bright green leaf with prominent veining, no patches, spots, or discoloration",
+"usd": 0.0028589999999999996,
+"seconds": 4.93
+},
+{
+"id": "validation-115",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with normal venation and light reflections",
+"usd": 0.002704,
+"seconds": 4.32
+},
+{
+"id": "validation-116",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Uniform green leaf with normal venation, no patches or lesions",
+"usd": 0.0027089999999999996,
+"seconds": 4.35
+},
+{
+"id": "validation-117",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with normal vein structure, no lesions or discoloration",
+"usd": 0.002809,
+"seconds": 4.42
+},
+{
+"id": "validation-118",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 42,
+"seen": "Very small dark brown/purple spots, some with faint rings. Minimal markings on otherwise healthy green leaf.",
+"usd": 0.0022839999999999996,
+"seconds": 3.42
+},
+{
+"id": "validation-119",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible veins and vein network, no discoloration or spots visible",
+"usd": 0.0022589999999999997,
+"seconds": 3.4
+},
+{
+"id": "validation-120",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Small pale marks, likely dust or light reflections. No brown patches or rust pustules visible.",
+"usd": 0.002949,
+"seconds": 5.23
+},
+{
+"id": "validation-121",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with natural veins and light reflections, no disease markings",
+"usd": 0.0026839999999999998,
+"seconds": 3.84
+},
+{
+"id": "validation-122",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with natural vein structure and light reflections. No lesions or pustules.",
+"usd": 0.002904,
+"seconds": 4.33
+},
+{
+"id": "validation-123",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible veins and natural texture. No discoloration, spots, or patches.",
+"usd": 0.002264,
+"seconds": 3.54
+},
+{
+"id": "validation-124",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible vein network. No spots, patches, discoloration, or raised dots.",
+"usd": 0.0022689999999999997,
+"seconds": 3.57
+},
+{
+"id": "validation-125",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even bright green leaf with visible veins, no discoloration, patches, or rust spots.",
+"usd": 0.002254,
+"seconds": 3.66
+},
+{
+"id": "validation-126",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green coloration with natural veins and light reflections",
+"usd": 0.002639,
+"seconds": 4.27
+},
+{
+"id": "validation-127",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green coloring with light reflections and visible veins. No brown patches, rust-colored dots, or yellow discoloration visible.",
+"usd": 0.002299,
+"seconds": 3.69
+},
+{
+"id": "validation-128",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with normal vein structure and light reflections. No patches or rust spots.",
+"usd": 0.0030589999999999997,
+"seconds": 4.67
+},
+{
+"id": "validation-129",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with visible veins and vascular pattern. No discoloration, spots, or patches visible.",
+"usd": 0.0022689999999999997,
+"seconds": 2.49
+},
+{
+"id": "validation-130",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Even green leaf with visible veins and light reflections. No patches, spots, or raised dots visible.",
+"usd": 0.002264,
+"seconds": 2.7
+},
+{
+"id": "validation-131",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Even green leaf with natural vein pattern, no lesions or discoloration",
+"usd": 0.0027289999999999997,
+"seconds": 3.87
+},
+{
+"id": "validation-132",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Uniform green leaf with normal vein structure, no patches or rust spots",
+"usd": 0.002744,
+"seconds": 3.75
+}
+]

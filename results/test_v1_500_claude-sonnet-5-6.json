@@ -1,0 +1,1154 @@
+[
+{
+"id": "test-0",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 93,
+"seen": "Angular, straight-edged brown spots bounded by veins, some with yellowing, plus holes on lower leaflets",
+"usd": 0.010144,
+"seconds": 3.7
+},
+{
+"id": "test-1",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Many tiny reddish-brown specks across a yellowing leaf, plus some larger angular brown patches near the base",
+"usd": 0.012744,
+"seconds": 6.09
+},
+{
+"id": "test-2",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Yellow-green leaf with scattered angular brown lesions, bounded by veins, mostly along lower edge and midrib",
+"usd": 0.010164,
+"seconds": 3.36
+},
+{
+"id": "test-3",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "Many angular brown spots bounded by veins, yellow halos, larger dead patches along leaf edges and tip",
+"usd": 0.010124,
+"seconds": 3.19
+},
+{
+"id": "test-4",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 90,
+"seen": "Angular, straight-edged brown spots bounded by veins, scattered on yellowing leaves; no raised rusty pustules",
+"usd": 0.010173999999999999,
+"seconds": 3.09
+},
+{
+"id": "test-5",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 88,
+"seen": "Angular, brown, vein-bounded lesions scattered across the green leaf, some with slight yellow halos",
+"usd": 0.010114,
+"seconds": 2.32
+},
+{
+"id": "test-6",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "angular brown spots bounded by veins, some with yellow halos, scattered across leaflets",
+"usd": 0.010054,
+"seconds": 2.28
+},
+{
+"id": "test-7",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "Angular, straight-edged brown spots bounded by veins, with yellowing tissue around them on several leaves",
+"usd": 0.010114,
+"seconds": 3.44
+},
+{
+"id": "test-8",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 88,
+"seen": "Angular brown spots bounded by veins, with yellow halos, scattered across a yellowing leaf",
+"usd": 0.010093999999999999,
+"seconds": 3.68
+},
+{
+"id": "test-9",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "Angular, straight-edged brown lesions bounded by veins, some with yellow halos, scattered across leaf and neighbouring leaves",
+"usd": 0.010213999999999999,
+"seconds": 3.38
+},
+{
+"id": "test-10",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 90,
+"seen": "Angular, brown, vein-bounded necrotic spots scattered across a yellowing leaf, with similar spots on lower leaves",
+"usd": 0.010194,
+"seconds": 3.58
+},
+{
+"id": "test-11",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Small angular brown spots bounded by veins, with yellow halos, concentrated near the leaf tip and edges",
+"usd": 0.010124,
+"seconds": 2.82
+},
+{
+"id": "test-12",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "Angular, straight-edged brown spots bounded by veins, with yellow halos across several leaflets",
+"usd": 0.010084,
+"seconds": 3.57
+},
+{
+"id": "test-13",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 95,
+"seen": "Angular, straight-edged reddish-brown lesions bounded by veins, with faint yellowing, across the main leaf.",
+"usd": 0.010164,
+"seconds": 4.25
+},
+{
+"id": "test-14",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 82,
+"seen": "Angular brown necrotic patches bounded by veins, yellow halos, many small dark specks on yellowing leaf",
+"usd": 0.010144,
+"seconds": 3.11
+},
+{
+"id": "test-15",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 96,
+"seen": "Many angular, brown, vein-bounded lesions with yellowing around them across the leaf; similar spots on neighbouring leaves",
+"usd": 0.010194,
+"seconds": 3.24
+},
+{
+"id": "test-16",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 96,
+"seen": "Angular brown lesions bounded by veins, scattered across the blade, with surrounding yellowing",
+"usd": 0.010394,
+"seconds": 2.61
+},
+{
+"id": "test-17",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "Scattered angular reddish-brown necrotic patches bounded by veins on a green leaf",
+"usd": 0.010064,
+"seconds": 3.62
+},
+{
+"id": "test-18",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 94,
+"seen": "Angular, vein-bounded brown-purple spots scattered across the blade and along the margins",
+"usd": 0.010303999999999999,
+"seconds": 3.14
+},
+{
+"id": "test-19",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 88,
+"seen": "Angular brown lesions bounded by veins, scattered across a yellowing leaf, some merging along the margins",
+"usd": 0.010114,
+"seconds": 2.97
+},
+{
+"id": "test-20",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 62,
+"seen": "Scattered small brown angular spots, larger brown necrotic patches along the edges, one torn margin",
+"usd": 0.012284,
+"seconds": 4.8
+},
+{
+"id": "test-21",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 97,
+"seen": "Many angular, brown, vein-bounded lesions with yellow halos on several leaflets; no raised orange rust pustules",
+"usd": 0.010164,
+"seconds": 3.77
+},
+{
+"id": "test-22",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 95,
+"seen": "Angular, straight-edged brown spots bounded by veins, with yellowing around them, mostly on the lower right side",
+"usd": 0.010133999999999999,
+"seconds": 3.12
+},
+{
+"id": "test-23",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 95,
+"seen": "Angular brown patches bounded by veins, scattered across yellowing leaflets; no raised rusty pustules visible",
+"usd": 0.010144,
+"seconds": 2.67
+},
+{
+"id": "test-24",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 96,
+"seen": "Angular, straight-edged brown lesions bounded by veins, with yellowing around them on several leaves",
+"usd": 0.010093999999999999,
+"seconds": 3.11
+},
+{
+"id": "test-25",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 95,
+"seen": "Angular, brown, vein-bounded lesions scattered across the leaf, with yellowing around them",
+"usd": 0.010084,
+"seconds": 3.91
+},
+{
+"id": "test-26",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 95,
+"seen": "angular brown lesions bounded by veins, scattered across yellowing and green leaflets",
+"usd": 0.010043999999999999,
+"seconds": 3.56
+},
+{
+"id": "test-27",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 80,
+"seen": "Scattered brown, somewhat angular necrotic spots, some vein-bounded, yellow patch on upper left edge, small hole",
+"usd": 0.010964,
+"seconds": 3.89
+},
+{
+"id": "test-28",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 95,
+"seen": "angular, straight-edged reddish-brown patches bounded by veins, with yellowing on the leaves",
+"usd": 0.010093999999999999,
+"seconds": 4.85
+},
+{
+"id": "test-29",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Angular, reddish-brown necrotic patches bounded by veins, some with slight yellowing, plus browned tip and edge",
+"usd": 0.010173999999999999,
+"seconds": 4.53
+},
+{
+"id": "test-30",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Green leaf with scattered angular reddish-brown necrotic spots bounded by veins, a few small whitish specks",
+"usd": 0.010144,
+"seconds": 4.71
+},
+{
+"id": "test-31",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 97,
+"seen": "Many angular, brown lesions bounded by veins, with yellow halos, scattered across green leaves",
+"usd": 0.010084,
+"seconds": 3.93
+},
+{
+"id": "test-32",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Small angular reddish-brown spots bounded by veins, slight yellowing around some, one round hole",
+"usd": 0.010084,
+"seconds": 3.23
+},
+{
+"id": "test-33",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 82,
+"seen": "Yellowing leaves with many brown, angular, vein-bounded spots scattered across the blades",
+"usd": 0.010804,
+"seconds": 5.81
+},
+{
+"id": "test-34",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 97,
+"seen": "Many angular, reddish-brown lesions bounded by veins across the leaf, some with slight yellow margins",
+"usd": 0.010114,
+"seconds": 5.42
+},
+{
+"id": "test-35",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 87,
+"seen": "Angular, brown, vein-bounded lesions scattered across leaf, with larger irregular blotch and yellowing areas",
+"usd": 0.010164,
+"seconds": 3.84
+},
+{
+"id": "test-36",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "Angular brown lesions bounded by veins, with widespread yellowing on the leaflet",
+"usd": 0.010054,
+"seconds": 3.93
+},
+{
+"id": "test-37",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 68,
+"seen": "Scattered brown angular spots with yellow halos, some along the margin, on an otherwise green leaf",
+"usd": 0.010093999999999999,
+"seconds": 3.67
+},
+{
+"id": "test-38",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 65,
+"seen": "Scattered small brown spots, some angular and vein-bounded, larger patches near right edge, slight yellowing",
+"usd": 0.012204,
+"seconds": 4.39
+},
+{
+"id": "test-39",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 90,
+"seen": "Many angular, brown-purple spots bounded by veins, scattered across yellowing leaves",
+"usd": 0.010064,
+"seconds": 2.92
+},
+{
+"id": "test-40",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 90,
+"seen": "Brown, angular, vein-bounded spots scattered across all three leaflets, visible on upper and lower surfaces",
+"usd": 0.010144,
+"seconds": 3.29
+},
+{
+"id": "test-41",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 77,
+"seen": "Yellow mottled leaf with scattered irregular brown angular spots; no raised orange rust pustules visible",
+"usd": 0.010124,
+"seconds": 3.36
+},
+{
+"id": "test-42",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 92,
+"seen": "Angular, straight-edged brown spots bounded by veins, some with yellow halos, scattered and along leaf margins",
+"usd": 0.010144,
+"seconds": 2.72
+},
+{
+"id": "test-43",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Small scattered orange-brown pustules with pale yellow halos across both green leaflets",
+"usd": 0.010003999999999999,
+"seconds": 3.3
+},
+{
+"id": "test-44",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Small brown spots with yellow halos scattered across the green leaf, plus a few irregular brown patches",
+"usd": 0.010054,
+"seconds": 3.48
+},
+{
+"id": "test-45",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Scattered small round brown spots with yellow halos, plus faint yellow flecking across the leaves",
+"usd": 0.010794,
+"seconds": 4.16
+},
+{
+"id": "test-46",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 95,
+"seen": "Small orange-brown pustules with yellow halos, clustered near the lower left edge and scattered on the leaf",
+"usd": 0.010084,
+"seconds": 3.86
+},
+{
+"id": "test-47",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 60,
+"seen": "Small yellow-halo spots with brown centres, plus several angular brown lesions bounded by veins",
+"usd": 0.010043999999999999,
+"seconds": 4.39
+},
+{
+"id": "test-48",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Small brown spots with yellow halos scattered on a green leaf, plus a few irregular brown lesions.",
+"usd": 0.010074,
+"seconds": 3.1
+},
+{
+"id": "test-49",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 70,
+"seen": "Small brown spots with yellow halos scattered across the leaf, mostly near the base and right side",
+"usd": 0.010024,
+"seconds": 4.16
+},
+{
+"id": "test-50",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 65,
+"seen": "Scattered brown angular and small round spots with pale yellow halos and whitish centers on yellowing leaflets",
+"usd": 0.010084,
+"seconds": 3.75
+},
+{
+"id": "test-51",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Small brown pustules ringed by yellow halos, mostly near the leaf tip, plus scattered tiny white specks",
+"usd": 0.010664,
+"seconds": 4.18
+},
+{
+"id": "test-52",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Angular brown lesions bounded by veins, plus many small pale-centred spots with yellow halos, on green leaf",
+"usd": 0.010104,
+"seconds": 3.54
+},
+{
+"id": "test-53",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Small tan spots with brown rims and yellowish halos, plus some irregular brown patches, on green leaves",
+"usd": 0.010074,
+"seconds": 3.59
+},
+{
+"id": "test-54",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Small brown-orange spots with yellow halos scattered across leaflets, round pustule-like dots, a few tiny holes",
+"usd": 0.010124,
+"seconds": 3.58
+},
+{
+"id": "test-55",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 93,
+"seen": "Small brown-orange raised pustules with yellow halos scattered across the leaflets",
+"usd": 0.009994,
+"seconds": 3.52
+},
+{
+"id": "test-56",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Small raised orange-brown pustules with yellow halos scattered across the leaf, plus a few dark spots near the tip",
+"usd": 0.010114,
+"seconds": 3.69
+},
+{
+"id": "test-57",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 90,
+"seen": "small orange-brown pustules with yellow halos scattered across green leaf, slight browning at edge",
+"usd": 0.010034,
+"seconds": 4.1
+},
+{
+"id": "test-58",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 88,
+"seen": "small yellow-haloed spots with brown centers scattered across the green leaflets",
+"usd": 0.009974,
+"seconds": 4.27
+},
+{
+"id": "test-59",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 95,
+"seen": "Small reddish-brown pustules with yellow halos scattered across a green leaf",
+"usd": 0.009984,
+"seconds": 3.87
+},
+{
+"id": "test-60",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 88,
+"seen": "Many small round pale-yellow halo spots with tiny brown centres scattered across the leaf; one small hole",
+"usd": 0.010334,
+"seconds": 4.0
+},
+{
+"id": "test-61",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 88,
+"seen": "Small brown pustules with pale yellow halos scattered across the leaf, some clustered; white specks, damaged edge",
+"usd": 0.010104,
+"seconds": 6.87
+},
+{
+"id": "test-62",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Many small round brown pustules with yellow halos scattered across the leaf, plus a few irregular brown patches",
+"usd": 0.010734,
+"seconds": 7.33
+},
+{
+"id": "test-63",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 88,
+"seen": "small yellow-haloed spots with dark brown raised centres scattered on the leaf, clustered near the yellowing tip",
+"usd": 0.010114,
+"seconds": 14.62
+},
+{
+"id": "test-64",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 88,
+"seen": "Scattered small reddish-brown pustules with yellow halos, plus a few larger reddish-brown blotches on green leaf",
+"usd": 0.010133999999999999,
+"seconds": 14.41
+},
+{
+"id": "test-65",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Small reddish-brown pustules with yellow halos scattered across green leaves, plus a few pale lesions and holes",
+"usd": 0.010104,
+"seconds": 14.0
+},
+{
+"id": "test-66",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Small pale yellow spots with tan centres scattered on leaflets, a few holes and brownish lesions",
+"usd": 0.010064,
+"seconds": 10.56
+},
+{
+"id": "test-67",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 72,
+"seen": "Small round brown and pale spots with yellow halos; lower yellowed leaves have larger brown blotches",
+"usd": 0.011394,
+"seconds": 11.6
+},
+{
+"id": "test-68",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 96,
+"seen": "many small reddish-brown pustules with yellow halos scattered across a green leaf",
+"usd": 0.009984,
+"seconds": 3.65
+},
+{
+"id": "test-69",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 70,
+"seen": "Small round spots with yellow halos scattered across leaf, plus some larger irregular brown patches",
+"usd": 0.011694,
+"seconds": 7.03
+},
+{
+"id": "test-70",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 72,
+"seen": "Small scattered round brown spots, some with pale yellow halos, on the leaf surface",
+"usd": 0.010704,
+"seconds": 6.58
+},
+{
+"id": "test-71",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 90,
+"seen": "small yellow-haloed spots with brown centres scattered over the green leaf, plus one small hole",
+"usd": 0.010034,
+"seconds": 7.46
+},
+{
+"id": "test-72",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Small brown-orange pustules with yellow halos scattered across the leaf, plus insect-chewed holes and ragged edges",
+"usd": 0.010133999999999999,
+"seconds": 6.91
+},
+{
+"id": "test-73",
+"truth": "bean_rust",
+"label": "angular_leaf_spot",
+"sure": 55,
+"seen": "Scattered small brown spots with yellow halos, some angular patches, and a large chewed hole on the leaves",
+"usd": 0.010114,
+"seconds": 6.29
+},
+{
+"id": "test-74",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 93,
+"seen": "Several small round brown-orange pustules with yellow halos scattered on an otherwise green leaf.",
+"usd": 0.010274,
+"seconds": 5.24
+},
+{
+"id": "test-75",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 90,
+"seen": "Small brown-orange pustules with yellow halos scattered across upper leaflets, plus a few larger brown spots",
+"usd": 0.010093999999999999,
+"seconds": 4.9
+},
+{
+"id": "test-76",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 90,
+"seen": "Small round spots with yellow halos scattered across green leaflets, a few tiny holes",
+"usd": 0.010003999999999999,
+"seconds": 4.41
+},
+{
+"id": "test-77",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Small brown spots with yellow halos scattered on the leaf blade, typical of rust pustules.",
+"usd": 0.010043999999999999,
+"seconds": 5.48
+},
+{
+"id": "test-78",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Many small round yellow spots, some with brown centres, scattered across the leaf; no large angular lesions",
+"usd": 0.010294,
+"seconds": 4.61
+},
+{
+"id": "test-79",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Many small round orange-brown pustules with yellow halos scattered across green leaflets",
+"usd": 0.009994,
+"seconds": 3.86
+},
+{
+"id": "test-80",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Small brown spots with yellow halos scattered across all three leaflets, mostly round, not vein-bounded",
+"usd": 0.010074,
+"seconds": 4.43
+},
+{
+"id": "test-81",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Small scattered reddish-brown pustule-like spots with yellow halos across the green leaf blade",
+"usd": 0.010043999999999999,
+"seconds": 4.35
+},
+{
+"id": "test-82",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Small yellow spots with brown centres scattered across green leaflets",
+"usd": 0.009934,
+"seconds": 3.4
+},
+{
+"id": "test-83",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 90,
+"seen": "Small orange-brown pustules with yellow halos scattered on both leaflets, plus chewed holes from insects",
+"usd": 0.010084,
+"seconds": 3.34
+},
+{
+"id": "test-84",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 95,
+"seen": "Small reddish-brown pustules ringed by yellow halos, scattered round spots across the leaf, not angular lesions",
+"usd": 0.010114,
+"seconds": 4.41
+},
+{
+"id": "test-85",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Many small, round brown spots with yellow halos on several leaves, plus holes and dry torn patches",
+"usd": 0.011344,
+"seconds": 4.95
+},
+{
+"id": "test-86",
+"truth": "healthy",
+"label": "healthy",
+"sure": 80,
+"seen": "Large green leaf with prominent veins and a few tiny brownish specks; no angular lesions or clear rust pustules",
+"usd": 0.010084,
+"seconds": 4.33
+},
+{
+"id": "test-87",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Scattered small reddish-brown dots, pale flecks, and a small tear near the leaf base",
+"usd": 0.011274,
+"seconds": 5.63
+},
+{
+"id": "test-88",
+"truth": "healthy",
+"label": "healthy",
+"sure": 55,
+"seen": "Green leaf with scattered small reddish-brown dots, a few pale yellowish patches near the lower edge",
+"usd": 0.010054,
+"seconds": 4.36
+},
+{
+"id": "test-89",
+"truth": "healthy",
+"label": "healthy",
+"sure": 60,
+"seen": "Small pale yellowish scraped patch and a few brownish spots near midvein; no pustules or angular lesions",
+"usd": 0.010064,
+"seconds": 3.39
+},
+{
+"id": "test-90",
+"truth": "healthy",
+"label": "healthy",
+"sure": 70,
+"seen": "Green leaf, mostly uniform, with a few small brown spots and tiny holes near edges",
+"usd": 0.010003999999999999,
+"seconds": 2.46
+},
+{
+"id": "test-91",
+"truth": "healthy",
+"label": "healthy",
+"sure": 62,
+"seen": "Green leaf with faint small yellowish speckles; no distinct angular brown lesions or clear rust pustules",
+"usd": 0.010064,
+"seconds": 4.56
+},
+{
+"id": "test-92",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Large central leaf is uniformly green with fine veins, one tiny brown speck; no angular lesions or pustules.",
+"usd": 0.010084,
+"seconds": 3.38
+},
+{
+"id": "test-93",
+"truth": "healthy",
+"label": "healthy",
+"sure": 95,
+"seen": "Uniform green leaf with clear veins, no angular lesions or rust pustules, only a tiny pale speck",
+"usd": 0.010433999999999999,
+"seconds": 4.11
+},
+{
+"id": "test-94",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 70,
+"seen": "Scattered small reddish-brown raised-looking spots and faint yellowish flecks on a green leaf",
+"usd": 0.010774,
+"seconds": 4.1
+},
+{
+"id": "test-95",
+"truth": "healthy",
+"label": "healthy",
+"sure": 93,
+"seen": "Uniformly green leaf with clear veins and fine hairs; no spots, pustules or lesions visible",
+"usd": 0.010043999999999999,
+"seconds": 4.06
+},
+{
+"id": "test-96",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Foreground leaf uniformly green with clear veins, no lesions or pustules; yellowing, spotted leaves lie behind.",
+"usd": 0.010133999999999999,
+"seconds": 5.15
+},
+{
+"id": "test-97",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with prominent veins, slight yellowish mottling and a few tiny marks; no distinct angular lesions or rust pustules",
+"usd": 0.010154,
+"seconds": 4.93
+},
+{
+"id": "test-98",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Green leaf with intact veins, a few tiny tan specks, no angular lesions or rust pustules",
+"usd": 0.010034,
+"seconds": 4.13
+},
+{
+"id": "test-99",
+"truth": "healthy",
+"label": "healthy",
+"sure": 72,
+"seen": "Green leaf with pale veins, a few tiny reddish-brown specks and faint yellow flecking; no angular lesions or pustules",
+"usd": 0.010144,
+"seconds": 4.08
+},
+{
+"id": "test-100",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Uniform green leaf with clear veins; a few tiny yellowish specks near the tip, no lesions or pustules",
+"usd": 0.010084,
+"seconds": 3.81
+},
+{
+"id": "test-101",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 60,
+"seen": "Small scattered yellow flecks, mostly near the base and midrib; no angular lesions or clear pustules",
+"usd": 0.011113999999999999,
+"seconds": 3.65
+},
+{
+"id": "test-102",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 60,
+"seen": "Green leaf with several small yellowish specks, mostly near the tip and left side; no angular brown lesions",
+"usd": 0.010064,
+"seconds": 2.72
+},
+{
+"id": "test-103",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 88,
+"seen": "Small orange-brown pustules with yellow halos scattered across the leaf, plus a few dark specks near the edge",
+"usd": 0.010093999999999999,
+"seconds": 4.21
+},
+{
+"id": "test-104",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with normal veins and texture; one small reddish-brown scrape-like mark, no pustules or angular lesions",
+"usd": 0.010444,
+"seconds": 3.64
+},
+{
+"id": "test-105",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Small scattered yellow-orange specks, mainly along the midrib; no angular brown lesions",
+"usd": 0.010464,
+"seconds": 3.91
+},
+{
+"id": "test-106",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniformly green leaf with normal veins, a small pale speck, no angular lesions or rust pustules",
+"usd": 0.010043999999999999,
+"seconds": 4.01
+},
+{
+"id": "test-107",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniform green leaf, clear veins, fine texture, one tiny brownish speck near left edge; no lesions or pustules",
+"usd": 0.010114,
+"seconds": 3.03
+},
+{
+"id": "test-108",
+"truth": "healthy",
+"label": "healthy",
+"sure": 60,
+"seen": "Green leaf with faint tiny yellow-brown specks, mostly lower half; no angular lesions or clear rust pustules",
+"usd": 0.012813999999999999,
+"seconds": 5.43
+},
+{
+"id": "test-109",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Green leaf with even veins, a few tiny brown specks, small tear near base, slightly notched edge",
+"usd": 0.010034,
+"seconds": 3.25
+},
+{
+"id": "test-110",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Large leaf with faint yellowish-brown speckles and small reddish spots; nearby leaves show tiny dots and yellow patches",
+"usd": 0.010164,
+"seconds": 4.87
+},
+{
+"id": "test-111",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniform green leaf with a few tiny pale specks and small brown spots; no angular lesions or rust pustules",
+"usd": 0.010774,
+"seconds": 4.46
+},
+{
+"id": "test-112",
+"truth": "healthy",
+"label": "healthy",
+"sure": 72,
+"seen": "Green leaf with textured surface and faint yellowish mottling; no angular brown lesions or rust pustules visible",
+"usd": 0.010074,
+"seconds": 3.86
+},
+{
+"id": "test-113",
+"truth": "healthy",
+"label": "healthy",
+"sure": 72,
+"seen": "Green leaf with a few small yellowish flecks, notched edge near tip, no angular lesions or rust pustules",
+"usd": 0.010074,
+"seconds": 4.1
+},
+{
+"id": "test-114",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Green leaf with small reddish-brown dots, mostly near the base and veins, plus slight pale speckling",
+"usd": 0.010074,
+"seconds": 3.33
+},
+{
+"id": "test-115",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 62,
+"seen": "Scattered small yellow flecks, a few small reddish-brown spots, a shadow, and a beetle at the tip",
+"usd": 0.011023999999999999,
+"seconds": 3.75
+},
+{
+"id": "test-116",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Foreground leaf is uniformly green with clear veins, no distinct lesions or rust pustules; a few tiny specks",
+"usd": 0.010104,
+"seconds": 3.95
+},
+{
+"id": "test-117",
+"truth": "healthy",
+"label": "healthy",
+"sure": 80,
+"seen": "Green leaf with a few tiny brownish specks; no angular lesions or clear raised rust pustules",
+"usd": 0.010034,
+"seconds": 4.88
+},
+{
+"id": "test-118",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniform green leaf with prominent veins, slight edge notches, faint yellowish speckling; no distinct lesions or pustules",
+"usd": 0.010133999999999999,
+"seconds": 3.88
+},
+{
+"id": "test-119",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with clear veins, a few tiny specks, no angular brown lesions or rust pustules",
+"usd": 0.010064,
+"seconds": 5.81
+},
+{
+"id": "test-120",
+"truth": "healthy",
+"label": "healthy",
+"sure": 82,
+"seen": "Green, evenly textured leaf with a few tiny reddish-brown specks; no angular lesions or clear rust pustules",
+"usd": 0.010584,
+"seconds": 5.99
+},
+{
+"id": "test-121",
+"truth": "healthy",
+"label": "healthy",
+"sure": 55,
+"seen": "Main leaves mostly green with faint specks; side leaves have a yellow patch and small brown damage",
+"usd": 0.012234,
+"seconds": 6.54
+},
+{
+"id": "test-122",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 50,
+"seen": "Small cluster of reddish-brown specks near the upper right edge; rest of leaf green, no angular lesions.",
+"usd": 0.011784,
+"seconds": 6.14
+},
+{
+"id": "test-123",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniform green leaf with clear veins, a few tiny pale specks, slight edge nicks; no pustules or angular lesions",
+"usd": 0.010124,
+"seconds": 4.79
+},
+{
+"id": "test-124",
+"truth": "healthy",
+"label": "healthy",
+"sure": 62,
+"seen": "Green leaves; large right leaf has faint brownish patches and small pale specks; no distinct pustules or angular lesions",
+"usd": 0.010093999999999999,
+"seconds": 4.24
+},
+{
+"id": "test-125",
+"truth": "healthy",
+"label": "healthy",
+"sure": 87,
+"seen": "Large foreground leaf is uniformly green, textured veins, no angular lesions or rust pustules; only minor tiny specks",
+"usd": 0.010114,
+"seconds": 3.65
+},
+{
+"id": "test-126",
+"truth": "healthy",
+"label": "bean_rust",
+"sure": 65,
+"seen": "Green leaf with faint yellowish speckles, several small orange-brown dots, and one small reddish-brown spot",
+"usd": 0.010093999999999999,
+"seconds": 2.99
+},
+{
+"id": "test-127",
+"truth": "healthy",
+"label": "healthy",
+"sure": 72,
+"seen": "Green leaf with a few small faint yellowish specks and patches, ragged edge; no angular lesions or rust pustules",
+"usd": 0.010093999999999999,
+"seconds": 2.63
+}
+]

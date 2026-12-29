@@ -1,0 +1,1199 @@
+[
+{
+"id": "validation-0",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 75,
+"seen": "Green leaf with several brown, somewhat angular necrotic patches, mostly on the upper left, limited by veins",
+"usd": 0.008938,
+"seconds": 3.0
+},
+{
+"id": "validation-1",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Small yellowish-brown pustule-like specks with yellow halos scattered across a light green leaf blade",
+"usd": 0.008868000000000001,
+"seconds": 2.97
+},
+{
+"id": "validation-2",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 70,
+"seen": "Yellowed leaf with many small rusty-brown speckles scattered across the blade, in bright sunlight",
+"usd": 0.008878,
+"seconds": 5.45
+},
+{
+"id": "validation-3",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 50,
+"seen": "Many small, scattered pinkish-purple spots across pale green leaves; low resolution and reddish cast obscure spot edges",
+"usd": 0.011888000000000001,
+"seconds": 7.12
+},
+{
+"id": "validation-4",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Green bean leaf held by hand, with several small tan-brown spots scattered across the blade, some with yellowish surrounds",
+"usd": 0.008928,
+"seconds": 4.34
+},
+{
+"id": "validation-5",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 65,
+"seen": "Green leaf with several small brown angular-to-irregular spots, some with yellowish surroundings, mostly across the middle",
+"usd": 0.008958,
+"seconds": 4.25
+},
+{
+"id": "validation-6",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 82,
+"seen": "Small scattered round brown pustules with yellow halos across the leaflets, some yellowing at edges",
+"usd": 0.009248000000000001,
+"seconds": 3.26
+},
+{
+"id": "validation-7",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 72,
+"seen": "Small, round, scattered brown spots, some with yellowish halos, on light green leaflets; low-resolution image",
+"usd": 0.009728,
+"seconds": 5.49
+},
+{
+"id": "validation-8",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Small scattered yellow-orange spots with tiny brown centres across several green leaflets",
+"usd": 0.008808,
+"seconds": 8.48
+},
+{
+"id": "validation-9",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 65,
+"seen": "Scattered small reddish-brown spots, roundish to slightly irregular, on an otherwise green leaf",
+"usd": 0.008878,
+"seconds": 9.22
+},
+{
+"id": "validation-10",
+"truth": "angular_leaf_spot",
+"label": "healthy",
+"sure": 40,
+"seen": "Yellowing leaves and a large green leaf with no clear angular lesions or rust pustules visible at this resolution",
+"usd": 0.008878,
+"seconds": 7.62
+},
+{
+"id": "validation-11",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Green leaf with scattered small rusty-brown raised-looking pustules, several with yellow halos, across the blade",
+"usd": 0.008898,
+"seconds": 6.99
+},
+{
+"id": "validation-12",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Green leaf with many small reddish-brown raised-looking spots, some with yellowish halos, scattered across the blade",
+"usd": 0.008908000000000001,
+"seconds": 6.87
+},
+{
+"id": "validation-13",
+"truth": "angular_leaf_spot",
+"label": "healthy",
+"sure": 82,
+"seen": "Green trifoliate leaves with smooth, evenly coloured surfaces; no clear angular lesions or rust pustules visible",
+"usd": 0.008928,
+"seconds": 6.97
+},
+{
+"id": "validation-14",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Scattered small reddish-brown spots with yellow halos, plus some larger yellow-brown patches on green leaves",
+"usd": 0.011308,
+"seconds": 7.79
+},
+{
+"id": "validation-15",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Many small, roundish reddish-brown spots scattered across a yellowing leaf, not clearly bounded by veins",
+"usd": 0.009718000000000001,
+"seconds": 6.73
+},
+{
+"id": "validation-16",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 68,
+"seen": "Irregular brown-purple patches, seemingly vein-bounded, on central leaf; neighbouring yellowing leaf also spotted",
+"usd": 0.010138000000000001,
+"seconds": 3.62
+},
+{
+"id": "validation-17",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 60,
+"seen": "Yellowing trifoliate leaves with many small scattered reddish-brown spots, roundish rather than sharply angular",
+"usd": 0.008918,
+"seconds": 3.84
+},
+{
+"id": "validation-18",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Green leaf with many small rusty-orange to brown round spots, some with yellow halos, scattered across the blade",
+"usd": 0.008888,
+"seconds": 3.11
+},
+{
+"id": "validation-19",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Yellow spot with orange-brown center near upper middle, plus several small rusty-orange pustules scattered across green leaf",
+"usd": 0.008928,
+"seconds": 2.95
+},
+{
+"id": "validation-20",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 55,
+"seen": "Several irregular tan-brown blotches with yellowing on the central leaf, mostly toward its upper half",
+"usd": 0.011238000000000001,
+"seconds": 5.26
+},
+{
+"id": "validation-21",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 60,
+"seen": "Yellowing leaf with irregular brown blotches, mostly near the upper part and edges; no clear rust pustules",
+"usd": 0.009748,
+"seconds": 3.98
+},
+{
+"id": "validation-22",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Green leaf with scattered small brown-dark spots, yellow halos, some yellowing and holes near edges",
+"usd": 0.008878,
+"seconds": 3.5
+},
+{
+"id": "validation-23",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 82,
+"seen": "Green leaf with scattered brown-purple angular blotches bounded by veins, some with yellowish surroundings",
+"usd": 0.008928,
+"seconds": 4.06
+},
+{
+"id": "validation-24",
+"truth": "angular_leaf_spot",
+"label": "healthy",
+"sure": 50,
+"seen": "Young green leaf held by fingers, with a few small pale yellowish and brown specks on the surface",
+"usd": 0.008818000000000001,
+"seconds": 4.54
+},
+{
+"id": "validation-25",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 65,
+"seen": "Green leaf with several irregular brown-tan spots and patches, some angular, slight yellowing, damaged edges",
+"usd": 0.008938,
+"seconds": 4.12
+},
+{
+"id": "validation-26",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 72,
+"seen": "Scattered irregular reddish-brown blotches, several with angular edges near veins, on a light green leaf",
+"usd": 0.010138000000000001,
+"seconds": 5.69
+},
+{
+"id": "validation-27",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 77,
+"seen": "Green leaflet with scattered reddish-brown angular patches bounded by veins, concentrated along margins and midsection",
+"usd": 0.008948000000000001,
+"seconds": 4.39
+},
+{
+"id": "validation-28",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 45,
+"seen": "A few small yellow-brown patches on the left side of an otherwise green leaf; image is small",
+"usd": 0.010968,
+"seconds": 5.92
+},
+{
+"id": "validation-29",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 77,
+"seen": "Scattered dark brown, irregular, angular-edged spots of varied size, with yellowing around them and along the lower edge",
+"usd": 0.009958,
+"seconds": 5.52
+},
+{
+"id": "validation-30",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 65,
+"seen": "Yellowing leaf with scattered irregular brown blotches, mostly toward one side and edges",
+"usd": 0.010928,
+"seconds": 6.3
+},
+{
+"id": "validation-31",
+"truth": "angular_leaf_spot",
+"label": "healthy",
+"sure": 60,
+"seen": "Green leaf with a few faint small yellowish-pale specks; no clear angular brown lesions or rust pustules",
+"usd": 0.008878,
+"seconds": 4.5
+},
+{
+"id": "validation-32",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 62,
+"seen": "Many irregular brown spots with yellowish edges scattered across the leaf, some appearing angular along veins",
+"usd": 0.010448,
+"seconds": 5.09
+},
+{
+"id": "validation-33",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 70,
+"seen": "Green leaf with scattered small reddish-brown round spots, some with faint yellow halos",
+"usd": 0.008818000000000001,
+"seconds": 4.89
+},
+{
+"id": "validation-34",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 50,
+"seen": "Small scattered reddish-brown dots on a pale green leaf; low resolution limits detail",
+"usd": 0.009888000000000001,
+"seconds": 5.65
+},
+{
+"id": "validation-35",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 70,
+"seen": "Green leaf with several small reddish-brown spots, some with yellowish halos, scattered between veins",
+"usd": 0.008848,
+"seconds": 5.2
+},
+{
+"id": "validation-36",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 75,
+"seen": "yellow blotches with many small rusty-brown dots scattered across green leaflets",
+"usd": 0.008788,
+"seconds": 3.88
+},
+{
+"id": "validation-37",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 85,
+"seen": "yellowing leaf with many angular brown spots bounded by veins, scattered across the blade",
+"usd": 0.008858000000000001,
+"seconds": 3.83
+},
+{
+"id": "validation-38",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Yellowing leaf with many small dark brown spots scattered across blade; brown dried leaf beside it",
+"usd": 0.008868000000000001,
+"seconds": 4.59
+},
+{
+"id": "validation-39",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 72,
+"seen": "Several scattered brown-grey patches with irregular, somewhat angular edges, mostly between veins, on a green leaflet",
+"usd": 0.010188000000000001,
+"seconds": 5.06
+},
+{
+"id": "validation-40",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 60,
+"seen": "Irregular brown patches and yellowing on leaflets, some lesions appearing vein-bounded; image is small",
+"usd": 0.010138000000000001,
+"seconds": 4.79
+},
+{
+"id": "validation-41",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Green leaf with many small reddish-brown round spots, some with yellow halos, scattered across the blade",
+"usd": 0.008858000000000001,
+"seconds": 4.22
+},
+{
+"id": "validation-42",
+"truth": "angular_leaf_spot",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Green leaf with yellowing patches and small brown spots, mostly on the lower left half near the edge",
+"usd": 0.008848,
+"seconds": 3.78
+},
+{
+"id": "validation-43",
+"truth": "angular_leaf_spot",
+"label": "angular_leaf_spot",
+"sure": 60,
+"seen": "Yellowing leaf with scattered, irregular brown spots of varying size, mostly toward the margins and center",
+"usd": 0.010548,
+"seconds": 4.87
+},
+{
+"id": "validation-44",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 70,
+"seen": "Held green bean leaf with smooth, even surface; no clear angular spots or rust pustules visible",
+"usd": 0.008828,
+"seconds": 4.23
+},
+{
+"id": "validation-45",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Green leaf with several small yellow-haloed spots with brown centres, a small hole, minor blemishes.",
+"usd": 0.008878,
+"seconds": 4.41
+},
+{
+"id": "validation-46",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 55,
+"seen": "Green leaf with a few small yellowish-brown specks near the tip and surface; no clear angular lesions or pustules",
+"usd": 0.008888,
+"seconds": 5.13
+},
+{
+"id": "validation-47",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Green trifoliate bean leaf with smooth, uniform surface; no visible angular lesions or rust pustules",
+"usd": 0.008878,
+"seconds": 5.78
+},
+{
+"id": "validation-48",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 80,
+"seen": "Green leaflets held by fingers, no clear angular lesions or rust pustules visible at this resolution",
+"usd": 0.009338,
+"seconds": 6.56
+},
+{
+"id": "validation-49",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 70,
+"seen": "Broad green leaf with slight wrinkling and faint pale mottling; no clear angular lesions or rust pustules visible",
+"usd": 0.008908000000000001,
+"seconds": 6.56
+},
+{
+"id": "validation-50",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Green leaf with several small, scattered yellowish specks, no clear large vein-bounded angular lesions",
+"usd": 0.010068,
+"seconds": 6.37
+},
+{
+"id": "validation-51",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 88,
+"seen": "Green leaf with several small orange-brown raised-looking spots surrounded by yellow halos, scattered across the blade",
+"usd": 0.008908000000000001,
+"seconds": 5.33
+},
+{
+"id": "validation-52",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 80,
+"seen": "Green bean leaflets with smooth surface, no clear spots or rust pustules; bright sunlight, soil background",
+"usd": 0.008878,
+"seconds": 5.13
+},
+{
+"id": "validation-53",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 55,
+"seen": "Green leaflets with a few small pale yellowish specks; no clear rust pustules or angular brown lesions",
+"usd": 0.010378,
+"seconds": 6.11
+},
+{
+"id": "validation-54",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Uniform green leaf held by hand, no clear angular lesions or rust pustules visible",
+"usd": 0.009118000000000001,
+"seconds": 4.02
+},
+{
+"id": "validation-55",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 62,
+"seen": "Small pale yellowish-white spots scattered on a green leaf, concentrated on the left side",
+"usd": 0.008828,
+"seconds": 4.37
+},
+{
+"id": "validation-56",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 68,
+"seen": "Green leaf with several small yellowish-brown speckled spots scattered on the blade, mostly near the middle and upper half",
+"usd": 0.008918,
+"seconds": 3.23
+},
+{
+"id": "validation-57",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 70,
+"seen": "Broad green leaves with smooth surfaces, no clear rust pustules or angular brown lesions; some yellowish leaves nearby",
+"usd": 0.008948000000000001,
+"seconds": 3.29
+},
+{
+"id": "validation-58",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Green trifoliate leaves with smooth, even color; one tiny pale spot on upper leaflet, no pustules or angular lesions",
+"usd": 0.008948000000000001,
+"seconds": 3.6
+},
+{
+"id": "validation-59",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 80,
+"seen": "Green leaf with prominent veins, mostly uniform surface, faint pale areas, no distinct angular lesions or rust pustules",
+"usd": 0.008938,
+"seconds": 4.85
+},
+{
+"id": "validation-60",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 85,
+"seen": "Green leaf with small yellow-orange raised-looking spots, one prominent with a yellow halo, scattered across the blade",
+"usd": 0.008928,
+"seconds": 5.29
+},
+{
+"id": "validation-61",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 72,
+"seen": "Small scattered yellowish-brown spots with pale halos across green leaf surfaces; no large angular lesions",
+"usd": 0.008888,
+"seconds": 7.11
+},
+{
+"id": "validation-62",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 65,
+"seen": "Mostly uniform green leaf with a few small pale yellowish specks; no clear angular lesions or rust pustules",
+"usd": 0.010168,
+"seconds": 6.87
+},
+{
+"id": "validation-63",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 72,
+"seen": "Green trifoliate bean leaf held by hand; surface looks mostly uniform, no clear rust pustules or angular lesions",
+"usd": 0.008928,
+"seconds": 5.81
+},
+{
+"id": "validation-64",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 72,
+"seen": "Green leaf with a few small pale yellowish specks near the upper left; no angular lesions or rust pustules",
+"usd": 0.008858000000000001,
+"seconds": 6.22
+},
+{
+"id": "validation-65",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 80,
+"seen": "Green trifoliate bean leaflets held by hand, mostly uniform, smooth surfaces, no clear angular lesions or rust pustules",
+"usd": 0.008978,
+"seconds": 7.42
+},
+{
+"id": "validation-66",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 55,
+"seen": "Large green leaflets with faint small pale specks; one small neighbouring leaf yellowed with brown spots, held by hand",
+"usd": 0.008908000000000001,
+"seconds": 6.02
+},
+{
+"id": "validation-67",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 65,
+"seen": "Green leaf with many small yellowish speckles and tiny brownish dots scattered across the upper surface",
+"usd": 0.008858000000000001,
+"seconds": 5.51
+},
+{
+"id": "validation-68",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Green leaf with a few pale yellowish spots and small brownish specks, mostly near the edge and upper surface",
+"usd": 0.008888,
+"seconds": 5.11
+},
+{
+"id": "validation-69",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 55,
+"seen": "Pale green leaf with scattered small yellowish-pale spots; no clear angular brown lesions visible at this resolution",
+"usd": 0.008918,
+"seconds": 4.08
+},
+{
+"id": "validation-70",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 62,
+"seen": "Green leaf with many small scattered brownish-yellow specks and a larger brown spot near the centre",
+"usd": 0.010058000000000001,
+"seconds": 5.94
+},
+{
+"id": "validation-71",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 80,
+"seen": "Green leaflet held by fingers, smooth surface, no clear angular lesions or rust pustules visible",
+"usd": 0.008848,
+"seconds": 5.0
+},
+{
+"id": "validation-72",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 45,
+"seen": "Green bean leaf with a few small pale and brownish spots, some holes near the tip and right side",
+"usd": 0.008808,
+"seconds": 4.77
+},
+{
+"id": "validation-73",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 65,
+"seen": "Main leaflets are evenly green without clear lesions; a smaller yellowing leaf behind has a few brown spots",
+"usd": 0.010368,
+"seconds": 6.23
+},
+{
+"id": "validation-74",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 85,
+"seen": "Uniform green leaf with clear veins, no visible spots, pustules or lesions; held by fingers in field",
+"usd": 0.008858000000000001,
+"seconds": 6.04
+},
+{
+"id": "validation-75",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 75,
+"seen": "Several small round pale-yellow spots, some with darker centres, scattered across an otherwise green leaf",
+"usd": 0.009508,
+"seconds": 6.33
+},
+{
+"id": "validation-76",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Many small orange-brown raised pustules with yellow halos scattered across the leaf, mostly along the right half",
+"usd": 0.008878,
+"seconds": 6.58
+},
+{
+"id": "validation-77",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 72,
+"seen": "Green leaf held by fingers, mostly uniform surface with a few tiny pale specks, no angular lesions or rust pustules",
+"usd": 0.008928,
+"seconds": 6.76
+},
+{
+"id": "validation-78",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 72,
+"seen": "Green held leaflets with smooth surface, no clear angular lesions or rust pustules; yellowing leaves in background",
+"usd": 0.009298,
+"seconds": 7.73
+},
+{
+"id": "validation-79",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Green leaf with several small yellowish spots, some with darker rust-coloured centres, scattered across the blade",
+"usd": 0.008878,
+"seconds": 7.33
+},
+{
+"id": "validation-80",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 80,
+"seen": "Broad green leaflet with smooth, mostly uniform surface; a few tiny pale specks, no angular lesions or rust pustules",
+"usd": 0.008948000000000001,
+"seconds": 7.24
+},
+{
+"id": "validation-81",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 95,
+"seen": "Many small orange-brown raised pustules with pale yellow halos scattered across the green leaf",
+"usd": 0.008828,
+"seconds": 5.78
+},
+{
+"id": "validation-82",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 72,
+"seen": "Central leaf is uniformly green with faint vein texture and slight pale mottling; no distinct pustules or angular lesions",
+"usd": 0.009398,
+"seconds": 5.72
+},
+{
+"id": "validation-83",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 92,
+"seen": "Many small round spots with yellow halos and brownish centers scattered across the green leaf",
+"usd": 0.008998,
+"seconds": 5.07
+},
+{
+"id": "validation-84",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 70,
+"seen": "Green leaflets in a hand, smooth surface with no clear angular brown lesions or rust pustules visible",
+"usd": 0.008858000000000001,
+"seconds": 4.87
+},
+{
+"id": "validation-85",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 62,
+"seen": "Small scattered pale yellowish-orange spots on a green leaf held by fingers; no clear angular brown lesions",
+"usd": 0.008908000000000001,
+"seconds": 4.9
+},
+{
+"id": "validation-86",
+"truth": "bean_rust",
+"label": "bean_rust",
+"sure": 80,
+"seen": "Small scattered reddish-brown spots and pale yellow flecks, roundish, some with yellow halos",
+"usd": 0.009738,
+"seconds": 4.08
+},
+{
+"id": "validation-87",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 82,
+"seen": "Green leaf with clear veins, a small pale nick near the upper edge, no pustules or angular lesions",
+"usd": 0.009328000000000001,
+"seconds": 3.96
+},
+{
+"id": "validation-88",
+"truth": "bean_rust",
+"label": "healthy",
+"sure": 70,
+"seen": "Green leaflets with even colour and veins; faint minor specks, no clear angular lesions or rust pustules",
+"usd": 0.009458000000000001,
+"seconds": 3.97
+},
+{
+"id": "validation-89",
+"truth": "healthy",
+"label": "healthy",
+"sure": 80,
+"seen": "Large foreground leaf is uniformly green with clear veins, no visible spots or pustules; background leaves show some yellowing",
+"usd": 0.008908000000000001,
+"seconds": 3.53
+},
+{
+"id": "validation-90",
+"truth": "healthy",
+"label": "healthy",
+"sure": 82,
+"seen": "Large green leaf in foreground with smooth surface and clear veins; no distinct pustules or angular lesions visible",
+"usd": 0.008878,
+"seconds": 3.81
+},
+{
+"id": "validation-91",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniform light green underside with clear veins; no angular lesions or rust pustules visible",
+"usd": 0.008788,
+"seconds": 3.39
+},
+{
+"id": "validation-92",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Green leaf underside with clear veins, uniform surface, no visible spots, pustules or lesions",
+"usd": 0.008828,
+"seconds": 3.22
+},
+{
+"id": "validation-93",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Large green leaf with clear veins and even surface; no distinct angular lesions or rust pustules visible",
+"usd": 0.008838,
+"seconds": 3.82
+},
+{
+"id": "validation-94",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with clear veins, one small pale yellowish spot near the upper midrib, no pustules",
+"usd": 0.008838,
+"seconds": 3.83
+},
+{
+"id": "validation-95",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with prominent veins and slightly textured surface; no distinct rust pustules or angular brown lesions visible",
+"usd": 0.008898,
+"seconds": 4.05
+},
+{
+"id": "validation-96",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Broad green leaflet with prominent veins, smooth uniform surface, no visible pustules or angular brown lesions",
+"usd": 0.008888,
+"seconds": 4.03
+},
+{
+"id": "validation-97",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniformly green leaf with prominent veins and textured surface; no visible spots, pustules or angular lesions",
+"usd": 0.008868000000000001,
+"seconds": 3.73
+},
+{
+"id": "validation-98",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Green leaf with clear veins, uniform surface, no visible angular lesions or rust pustules",
+"usd": 0.008818000000000001,
+"seconds": 4.19
+},
+{
+"id": "validation-99",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Large central leaf is uniformly green with clear veins; no visible angular lesions or rust pustules.",
+"usd": 0.008838,
+"seconds": 4.15
+},
+{
+"id": "validation-100",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniformly green leaf with clear veins; no distinct angular lesions or rust pustules visible; thumb holding base",
+"usd": 0.008898,
+"seconds": 4.54
+},
+{
+"id": "validation-101",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf tip with clear veins, a few faint pale specks, no distinct rust pustules or angular lesions",
+"usd": 0.008878,
+"seconds": 4.65
+},
+{
+"id": "validation-102",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniformly green leaf with clear veins, no visible spots, pustules, or lesions; slight glare from sunlight",
+"usd": 0.008898,
+"seconds": 3.13
+},
+{
+"id": "validation-103",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniformly green leaf with normal veins; no angular brown lesions, rust pustules or yellow spots visible",
+"usd": 0.008878,
+"seconds": 3.42
+},
+{
+"id": "validation-104",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Uniform green leaf with clear veins, held by fingers; no distinct angular lesions or rust pustules visible",
+"usd": 0.008878,
+"seconds": 3.19
+},
+{
+"id": "validation-105",
+"truth": "healthy",
+"label": "healthy",
+"sure": 77,
+"seen": "Foreground leaf is uniformly green with clear veins; no visible angular spots or rust pustules at this resolution",
+"usd": 0.009418000000000001,
+"seconds": 4.31
+},
+{
+"id": "validation-106",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniformly green leaf with clear veins; no visible angular lesions, rust pustules, or yellowing",
+"usd": 0.008858000000000001,
+"seconds": 4.46
+},
+{
+"id": "validation-107",
+"truth": "healthy",
+"label": "healthy",
+"sure": 77,
+"seen": "Green leaf with prominent veins, a few faint tiny pale specks, no distinct angular lesions or rust pustules",
+"usd": 0.008898,
+"seconds": 4.66
+},
+{
+"id": "validation-108",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Smooth, uniformly green leaflet held by fingers; no angular brown lesions or rust pustules visible",
+"usd": 0.008868000000000001,
+"seconds": 5.48
+},
+{
+"id": "validation-109",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Uniformly green leaf with clear veins; no visible angular lesions, rust pustules, or yellow halos",
+"usd": 0.009118000000000001,
+"seconds": 4.24
+},
+{
+"id": "validation-110",
+"truth": "healthy",
+"label": "healthy",
+"sure": 70,
+"seen": "Large central leaf is green and smooth with one small whitish spot; no clear angular lesions or rust pustules",
+"usd": 0.008858000000000001,
+"seconds": 4.17
+},
+{
+"id": "validation-111",
+"truth": "healthy",
+"label": "healthy",
+"sure": 82,
+"seen": "Large green leaf in foreground with smooth, even surface; no visible angular lesions or rust pustules",
+"usd": 0.008838,
+"seconds": 4.57
+},
+{
+"id": "validation-112",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniformly green leaf with clear veins; no angular brown spots or rust pustules visible",
+"usd": 0.009128,
+"seconds": 5.01
+},
+{
+"id": "validation-113",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Uniform light green leaf with clear veins; no angular lesions or rust pustules, only tiny faint specks",
+"usd": 0.008868000000000001,
+"seconds": 4.91
+},
+{
+"id": "validation-114",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Green leaf with prominent veins and textured surface; no distinct spots, pustules or angular lesions; reddish soil behind",
+"usd": 0.008918,
+"seconds": 4.62
+},
+{
+"id": "validation-115",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with clear veins, no visible angular lesions, rust pustules, or yellowing",
+"usd": 0.008848,
+"seconds": 4.88
+},
+{
+"id": "validation-116",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with clear veins; no visible angular lesions, rust pustules, or notable discolouration",
+"usd": 0.008868000000000001,
+"seconds": 4.37
+},
+{
+"id": "validation-117",
+"truth": "healthy",
+"label": "healthy",
+"sure": 80,
+"seen": "Green leaf with prominent veins, uniform surface, a shadow at lower right; no distinct spots or rust pustules",
+"usd": 0.008898,
+"seconds": 4.43
+},
+{
+"id": "validation-118",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Green bean leaf with smooth, even surface and clear veins; no rust pustules or angular lesions visible",
+"usd": 0.008858000000000001,
+"seconds": 4.95
+},
+{
+"id": "validation-119",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniform green leaf with prominent veins, held in hand; no visible pustules, angular lesions or yellowing",
+"usd": 0.008878,
+"seconds": 4.92
+},
+{
+"id": "validation-120",
+"truth": "healthy",
+"label": "healthy",
+"sure": 75,
+"seen": "Green leaf with a few small whitish specks along the midrib; no angular brown lesions or rust pustules",
+"usd": 0.008848,
+"seconds": 4.5
+},
+{
+"id": "validation-121",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with prominent veins and textured surface; no angular lesions, rust pustules or clear discoloration",
+"usd": 0.008898,
+"seconds": 4.46
+},
+{
+"id": "validation-122",
+"truth": "healthy",
+"label": "healthy",
+"sure": 88,
+"seen": "Uniform green leaf with clear veins, no visible angular lesions or rust pustules; held by fingers",
+"usd": 0.008848,
+"seconds": 4.7
+},
+{
+"id": "validation-123",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "Uniform green leaf with clear veins, no visible angular lesions or rust pustules; fingers holding it",
+"usd": 0.008858000000000001,
+"seconds": 5.8
+},
+{
+"id": "validation-124",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Uniformly green leaf with clear veins, no angular brown lesions or rust pustules; held by fingers",
+"usd": 0.008858000000000001,
+"seconds": 4.89
+},
+{
+"id": "validation-125",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf tip with clear veins, a few tiny pale specks; no angular lesions or rust pustules visible",
+"usd": 0.008878,
+"seconds": 4.46
+},
+{
+"id": "validation-126",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with prominent veins, smooth uniform surface, no clear lesions or rust pustules; thumb holding it",
+"usd": 0.008908000000000001,
+"seconds": 3.96
+},
+{
+"id": "validation-127",
+"truth": "healthy",
+"label": "healthy",
+"sure": 80,
+"seen": "Green bean leaves in sunlight with smooth surfaces; no distinct angular brown lesions or rusty pustules visible",
+"usd": 0.008918,
+"seconds": 4.26
+},
+{
+"id": "validation-128",
+"truth": "healthy",
+"label": "healthy",
+"sure": 90,
+"seen": "Uniform green leaf with clear veins; no angular brown lesions, rust pustules or yellow halos visible",
+"usd": 0.008868000000000001,
+"seconds": 4.15
+},
+{
+"id": "validation-129",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Underside of a green leaf with clear veins; no rust pustules, angular lesions or spots visible",
+"usd": 0.008828,
+"seconds": 4.29
+},
+{
+"id": "validation-130",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with even surface and clear veins; no distinct angular lesions or rust pustules visible",
+"usd": 0.008828,
+"seconds": 4.09
+},
+{
+"id": "validation-131",
+"truth": "healthy",
+"label": "healthy",
+"sure": 85,
+"seen": "Green leaf with prominent veins, uniform surface, no distinct angular lesions or rust pustules; fingers holding base",
+"usd": 0.008908000000000001,
+"seconds": 3.7
+},
+{
+"id": "validation-132",
+"truth": "healthy",
+"label": "healthy",
+"sure": 92,
+"seen": "uniformly green broad leaf with clear veins, no visible spots, pustules or lesions; held by fingers",
+"usd": 0.008858000000000001,
+"seconds": 3.6
+}
+]

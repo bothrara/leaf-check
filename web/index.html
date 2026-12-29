@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaf Check</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{color-scheme:light dark;--ink:#1d2b1f;--page:#fbfcf9;--line:#d5dcd2;--go:#2c6a35;--warn:#8a4b08}
+@media(prefers-color-scheme:dark){:root{--ink:#e8eee6;--page:#141a15;--line:#3a453b;--go:#5fae6b;--warn:#f0a95a}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:17px/1.45 system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:1.25rem 1rem 6rem}h1{font-size:1.4rem;margin:0}p{margin:.4rem 0 1rem}
+label.take{position:fixed;left:1rem;right:1rem;bottom:1rem;max-width:32rem;margin:auto;padding:1rem;text-align:center;border-radius:.75rem;background:var(--go);color:#fff;font-weight:600;font-size:1.1rem}
+label.take:focus-within{outline:3px solid var(--ink)}@media(prefers-color-scheme:dark){label.take{color:#0c140d}}
+label.take input{position:absolute;opacity:0;inset:0}ul{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:5.5rem 1fr;gap:.9rem;padding:.9rem 0;border-top:1px solid var(--line)}
+img{width:5.5rem;height:5.5rem;object-fit:cover;border-radius:.5rem}b{display:block;font-size:1.1rem}small{display:block}.warn{color:var(--warn)}
+select{font:inherit;margin-top:.4rem;min-height:2.75rem;max-width:100%}
+</style>
+<main>
+<h1>Leaf Check</h1>
+<p id="net" role="status"></p>
+<ul id="list" aria-live="polite"></ul>
+</main>
+<label class="take">Take a photo<input id="cam" type="file" accept="image/*" capture="environment"></label>
+<script src="app.js"></script>
+</html>
